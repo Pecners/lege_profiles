@@ -20,7 +20,7 @@ mke_county <- counties(state = "WI", cb = TRUE, resolution = "500k") |>
 
 sbds <- tribble(
   ~district, ~title, ~name,
-  "Milwaukee County", "County Executive", "David Crowley"
+  "Milwaukee County", "County Executive", "Marcelia Nicholson-Bovell"
 )
 
 
